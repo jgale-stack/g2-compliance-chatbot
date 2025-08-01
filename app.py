@@ -1,1 +1,1 @@
-# Streamlit app placeholder for G2 COMPLIANCE chatbot
+openai.api_key = st.secrets["OPENAI_API_KEY"]
